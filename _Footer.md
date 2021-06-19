@@ -1,0 +1,1 @@
+Copyright © 2021 Best Application Studio. All rights reserved.
