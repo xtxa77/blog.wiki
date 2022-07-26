@@ -2,6 +2,10 @@ Business privacy policy
 
 In this document we inform you about the processing and the privacy of your personal data when using our services and applications. Your privacy is very important to us. Accordingly, we have developed this Policy in order for you to understand how we collect, use, communicate and disclose and make use of personal information. The following outlines our privacy policy.
 
+Screen Recording Data (for Best Screen Mirror macOS app)
+
+Only the "Screen Mirroring" feature of this app uses Screen Recording. The app captures video frames from computer screen that the users have chosen to be mirrored. The only purpose of collecting screen recording data is to mirror the computer screen to your devices in the same local network. The entire data is processed locally on your computer. Screen Recording data will only be used within "Screen Mirroring" feature, and we never share it to any third parties. The app doesn't save screen recording data into the disk and the data doesn't pass through any of external servers. The app temporarily stores the screen recording data into the memory in order to mirror the screen to your devices. After that, the data will be removed from memory.
+
 In a nutshell
 
 * We don’t ask you for personal information and we do not collect any system/computer data. We do not access your files, folders or system information (unless the application needs such access to make features available - for example storage cleanup).
