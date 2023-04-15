@@ -1,1 +1,1 @@
-Copyright © 2021 Best Application Studio. All rights reserved.
+Copyright © 2023 Best Application Studio. All rights reserved.
